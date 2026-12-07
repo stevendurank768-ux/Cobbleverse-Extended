@@ -1,4 +1,4 @@
 {
-  "payload": "{\"pack\":\"cobbleverse-extended-addons-v1\",\"base\":\"1.8.1\",\"minecraft\":\"1.21.1\",\"fabric\":\"0.19.5\",\"revision\":1796614345988,\"mods\":[]}",
-  "signature": "ZaWAg5ygh8ED1NAuohQ2Q8xH+UKDt1iyJ57tGIvnIsKXbp50XTSkWsSYw0FHqpyPXo8iI4s8FcY+s2JUedlXBQ=="
+  "payload": "{\"pack\":\"cobbleverse-extended-addons-v1\",\"base\":\"1.8.1\",\"minecraft\":\"1.21.1\",\"fabric\":\"0.19.5\",\"revision\":1796615476400,\"mods\":[{\"name\":\"exposure-fabric-1.21.1-1.9.21.jar\",\"id\":\"exposure\",\"sha512\":\"251eb457409bdec260bb1a7c48a5656815acdfaae17e5aad55fc6de3a9c2a67f88816c02b83bec46d44efadb336c8a2831b5117315f3071b6e843af00ecc0cd2\",\"size\":1995103,\"url\":\"https://cdn.modrinth.com/data/hB899VmG/versions/V8jUhCBa/exposure-fabric-1.21.1-1.9.21.jar\"}]}",
+  "signature": "Wy7WTV7V60nG2j21Hf5JSQPkWCXwmCJNW9zSafr6nlCTvmHgNtgLlWPIRhIhkUQrjzzSjHB9KzpK7kcqrSNRCw=="
 }
